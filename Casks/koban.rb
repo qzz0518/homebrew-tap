@@ -1,6 +1,6 @@
 cask "koban" do
-  version "0.1.1"
-  sha256 "684cfe18340b88da035c29218f8a1d19e41fe808217077f3bcbdcf331faf6c03"
+  version "0.1.2"
+  sha256 "2b8cb3b41b7cfed36b297ee623b1db47ce9e5317818b1bade7734c607e263e81"
 
   url "https://github.com/qzz0518/Koban/releases/download/v#{version}/Koban-#{version}.dmg"
   name "Koban"
@@ -13,7 +13,7 @@ cask "koban" do
   end
 
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: ">= :sequoia"
 
   app "Koban.app"
 
