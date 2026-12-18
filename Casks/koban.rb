@@ -1,6 +1,6 @@
 cask "koban" do
-  version "0.1.5"
-  sha256 "fbb47e19b08a08d3b72186c34f8dea29feb7ddad7d51569ad7dff328f322d380"
+  version "0.1.6"
+  sha256 "e97e6359a8700155679f9e0c86c4895cca231767a2f06da9c5ccfd4159ac1f4a"
 
   url "https://github.com/qzz0518/Koban/releases/download/v#{version}/Koban-#{version}.dmg"
   name "Koban"
