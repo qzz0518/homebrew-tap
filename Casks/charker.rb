@@ -1,6 +1,6 @@
 cask "charker" do
-  version "0.5.9"
-  sha256 "3d894519e4d5d7b65a67fc87b82573524d1742a46cf90dc8b911bd3859af75ec"
+  version "0.5.10"
+  sha256 "c5c645bda03d445a7e06f1aa7775c3332fe743a531c53ea42ec2fb7d3a008d3c"
 
   url "https://github.com/qzz0518/Charker/releases/download/v#{version}/Charker-#{version}.dmg"
   name "Charker"
