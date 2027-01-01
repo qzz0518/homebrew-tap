@@ -1,6 +1,6 @@
 cask "dukou" do
-  version "0.1.23"
-  sha256 "f8961bb205acc9278799a7a65c43643dfc463d3ec786ebe063ff7e215bd8035d"
+  version "0.1.24"
+  sha256 "29d430e1aa39b095cbc5f63b08379743e5fc91678b533316a7adf4df1d17b60f"
 
   url "https://github.com/qzz0518/Dukou/releases/download/v#{version}/Dukou-#{version}.dmg"
   name "Dukou"
